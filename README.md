@@ -1,16 +1,52 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**chambtai-sys/chambtai-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🐱 Hey, I'm Perseu
 
-Here are some ideas to get you started:
+**AI experiments, Chrome extensions, and cool repositories — welcome to the sys profile.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build software in public: Windows apps, coding agents, developer tools,
+and whatever idea refuses to leave my head until it ships.
+
+</div>
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it is |
+|---|---|
+| [**WinUI Expand**](https://github.com/chambtai-sys/WinUI-Expand) | Spreading WinUI into almost every app — a WinUI 3 Settings app and Installer for Windows 10 1809+ and Windows 11. |
+| [**CodeZer0**](https://github.com/chambtai-sys/CodeZer0) | A coding-agent CLI built from zero, inspired by OpenCode, Codex and Pi. |
+| [**CodeZer0 Desktop**](https://github.com/chambtai-sys/CodeZer0-Desktop) | The CodeZer0 coding agent with a GUI — tool cards with diffs, approval modal, Plan/Build modes. *(open alpha)* |
+| [**MCPHold**](https://github.com/chambtai-sys/MCPHold) | An MCP server that holds your API keys, tasks and notes in an encrypted vault — local (stdio) and remote (HTTP) versions. |
+| [**LibreNT**](https://github.com/chambtai-sys/LibreNT) | 📄 A free office suite for Windows NT 4.0 — Writer and Calc, written in QBasic. Yes, really. |
+
+## 🎙️ GitTalk
+
+I host a daily podcast about GitHub news — new episodes every morning:
+
+**[▶️ Listen to GitTalk](https://muse.ai/podcasts/feed/1355371187661386/3bf98207-ee67-4bb0-92ce-e30e8868a12f)**
+
+## 🧪 What you'll find here
+
+- 🤖 **AI experiments** — agents, tutors, music theory, map chatbots, AR history
+- 🧩 **Chrome extensions** — small tools that make browsing easier
+- 🪟 **Windows software** — WinUI apps, installers, and retro computing for fun
+- 🛠️ **Developer tools** — CLIs, terminal apps, and automation
+
+## 💻 Tech I reach for
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
+![WinUI](https://img.shields.io/badge/WinUI_3-0078D4?style=flat&logo=windows&logoColor=white)
+
+---
+
+<div align="center">
+
+*70+ public repositories and counting — star something if it made you smile ⭐*
+
+</div>
