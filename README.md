@@ -35,7 +35,7 @@ I don't build alone anymore. **PawOps** is my team of AI agents, each with a job
 | 🖥️ **Q** | Browser agent — research, sites and signed-in Chrome work, with a voice mode | `/Q <task>` · `/Q-voice` |
 | ⚡ **Flash** | Chrome Extension generator — Manifest V3 extensions ready to load or publish | `/Flash <idea>` |
 
-Recent PawOps work: **Project P.J — Peace, Jules 🖐😌**, reviving my Jules-era projects before Jules shuts down. First rescue: [**Koder**](https://github.com/chambtai-sys/Koder), my old web IDE for JavaScript, C# and the Spark language, brought back as **Koder 2.0**. Then [**Ingrid**](https://github.com/chambtai-sys/Ingrid), my localhost spreadsheet, brought back as **Ingrid 2.0**.
+Recent PawOps work: **Project P.J — Peace, Jules 🖐😌**, reviving my Jules-era projects before Jules shuts down. First rescue: [**Koder**](https://github.com/chambtai-sys/Koder), my old web IDE for JavaScript, C# and the Spark language, brought back as **Koder 2.0**. Then [**Ingrid**](https://github.com/chambtai-sys/Ingrid), my localhost spreadsheet, brought back as **Ingrid 2.0**, and [**Flora**](https://github.com/chambtai-sys/Flora), my project-scaffolding CLI, blooming again as **Flora 2.0**.
 
 ## 🎙️ GitTalk
 
