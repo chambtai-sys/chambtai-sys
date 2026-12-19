@@ -18,6 +18,7 @@ and whatever idea refuses to leave my head until it ships.
 | [**WinUI Expand**](https://github.com/chambtai-sys/WinUI-Expand) | Spreading WinUI into almost every app — a WinUI 3 Settings app and Installer for Windows 10 1809+ and Windows 11. |
 | [**CodeZer0**](https://github.com/chambtai-sys/CodeZer0) | A coding-agent CLI built from zero, inspired by OpenCode, Codex and Pi. |
 | [**CodeZer0 Desktop**](https://github.com/chambtai-sys/CodeZer0-Desktop) | The CodeZer0 coding agent with a GUI — tool cards with diffs, approval modal, Plan/Build modes. *(open alpha)* |
+| [**Pika Linux**](https://github.com/chambtai-sys/Pika-Linux) | A whole Linux distro built entirely from scratch — custom kernel, static BusyBox, our own init and package manager. Bootable 18 MB ISO. |
 | [**MCPHold**](https://github.com/chambtai-sys/MCPHold) | An MCP server that holds your API keys, tasks and notes in an encrypted vault — local (stdio) and remote (HTTP) versions. |
 | [**LibreNT**](https://github.com/chambtai-sys/LibreNT) | 📄 A free office suite for Windows NT 4.0 — Writer and Calc, written in QBasic. Yes, really. |
 
