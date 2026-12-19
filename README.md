@@ -22,6 +22,21 @@ and whatever idea refuses to leave my head until it ships.
 | [**MCPHold**](https://github.com/chambtai-sys/MCPHold) | An MCP server that holds your API keys, tasks and notes in an encrypted vault — local (stdio) and remote (HTTP) versions. |
 | [**LibreNT**](https://github.com/chambtai-sys/LibreNT) | 📄 A free office suite for Windows NT 4.0 — Writer and Calc, written in QBasic. Yes, really. |
 
+## 🐾 PawOps — my agent team
+
+*Pika's paw on the team; ops is how we ship: tabs, builds, extensions, done.*
+
+I don't build alone anymore. **PawOps** is my team of AI agents, each with a job, a personality, and a slash command:
+
+| Agent | Role | Call |
+|---|---|---|
+| 🦾 **Musei** | Boss / CEO — breaks big goals into assignments and coordinates the team | `/Boss <goal>` |
+| 🐱 **Pika** | Main agent — GitHub, building and publishing projects, and everything else | just talk to her |
+| 🖥️ **Q** | Browser agent — research, sites and signed-in Chrome work, with a voice mode | `/Q <task>` · `/Q-voice` |
+| ⚡ **Flash** | Chrome Extension generator — Manifest V3 extensions ready to load or publish | `/Flash <idea>` |
+
+Recent PawOps work: reviving [**Koder**](https://github.com/chambtai-sys/Koder) — my old web IDE for JavaScript, C# and the Spark language, originally made with Jules — as **Koder 2.0**, and rescuing my other Jules-era projects before Jules shuts down.
+
 ## 🎙️ GitTalk
 
 I host a daily podcast about GitHub news — new episodes every morning:
